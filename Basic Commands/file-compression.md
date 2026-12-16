@@ -1,4 +1,5 @@
 |<< File Compression >>|
+|-------------|
 <br>
 
 A ```tar.gz``` file is a common archive format used in Unix and Unix-like systems, including Linux. It is a combination of two different types of files:
