@@ -1,3 +1,7 @@
+|<< File Compression >>|
+|-------------|
+<br>
+
 A ```tar.gz``` file is a common archive format used in Unix and Unix-like systems, including Linux. It is a combination of two different types of files:
 
 **TAR (Tape Archive):** This is a file format used to collect many files into one single archive file, often called a tarball. It doesn't compress the files; it just bundles them together. The extension for TAR files is usually ```.tar```.
