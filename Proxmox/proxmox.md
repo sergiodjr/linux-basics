@@ -8,8 +8,9 @@ pct set xxx --hostname new_name
 ```
 <br>
 
-Proxmox storage configuration
+*Proxmox storage configuration*
+```
 /etc/pve/storage.cfg
-
-
+```
+<br>
 
