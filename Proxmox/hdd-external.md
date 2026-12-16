@@ -1,3 +1,7 @@
+|<< HDD External >>|
+|-------------|
+<br>
+
 Mount the HDDs on the Proxmox Host
 Identify the devices using ```lsblk``` to confirm their device names ```/dev/sdb1, /dev/sdc1```
 
