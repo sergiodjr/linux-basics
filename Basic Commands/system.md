@@ -20,6 +20,12 @@ ls -la
 ```
 <br>
 
+*List shared Samba (SMB/CIFS)*
+```
+findmnt -t cifs
+```
+<br>
+
 *Reboots the system immediately*
 ```
 sudo reboot
