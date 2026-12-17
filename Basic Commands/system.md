@@ -8,6 +8,18 @@ lsb_release -a
 ```
 <br>
 
+*List folders and files*
+```
+ls
+```
+<br>
+
+*List hidden folders and files*
+```
+ls -la
+```
+<br>
+
 *Reboots the system immediately*
 ```
 sudo reboot
